@@ -18,3 +18,5 @@ Estou aprendendo:
 -O que é github.
 -Como criar repositórios.
 -Como salvar versões dos meus projetos.
+Aprendizado novo:
+-Aprendi a enviar o projeto para o github usando git push
