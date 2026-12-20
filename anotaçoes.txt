@@ -1,0 +1,20 @@
+MEU DIARIO DE ESTUDOS
+
+Curso técnico de informática
+
+o que estou aprendendo:
+
+1.Conhecendo o git.
+2.Conhecendo o GitHub.
+3.Aprendendo comandos básicos.
+
+Meu objetivo:
+aprender a utilizar o GitHub com confiança.
+
+Meu primeiro projeto usando o GitHub
+
+Estou aprendendo:
+-O que é git.
+-O que é github.
+-Como criar repositórios.
+-Como salvar versões dos meus projetos.
